@@ -19,6 +19,7 @@ The installer is not code-signed, so Windows may show **"Windows protected your 
 - **Your own desktop picture as the background**, with the tile, edge and glow colors matched to it.
 - **Neon hex tiles** that ripple on their own and react to the mouse.
 - **Music visualizer** on both the wallpaper and the screen saver: Pulse style, everything combined (Stereo and Surround layouts are a choice in Settings), tiles that fade with the volume. With nothing playing, the field is calm.
+- **Song name and buttons** on one slim line in the lower middle: previous, play / pause, next, and a full-screen button. Works with any player Windows shows in its volume flyout (Spotify, a browser, Media Player). On the screen saver, Space and the arrow keys work too.
 - **Clock** with seconds, date, weather, network speed and free disk space.
 - **Notifications** floating on the tiles, if Windows notifications are switched on for you.
 - **Visual quality on Auto:** it checks the graphics chip, processor, memory and screens and picks what the PC can draw smoothly.
