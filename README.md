@@ -37,6 +37,8 @@ Three styles (Skyline, Pulse, Tide), each in three sound layouts:
 
 It follows whatever comes out of the speakers or headphones, from any app.
 
+While it is showing music, the screen stays on: no screen-off, screen saver or lock from sitting still while you listen. With nothing playing, or with the desktop covered, the PC sleeps and locks as usual.
+
 ## It keeps running
 
 - Starts with Windows.
